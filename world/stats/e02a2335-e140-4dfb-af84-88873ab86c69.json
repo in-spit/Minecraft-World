@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 956,
+      "minecraft:walk_one_cm": 4241,
+      "minecraft:leave_game": 7,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 255,
+      "minecraft:play_time": 7030,
+      "minecraft:damage_dealt": 160,
+      "minecraft:jump": 69,
+      "minecraft:time_since_death": 921,
+      "minecraft:sprint_one_cm": 6875,
+      "minecraft:fall_one_cm": 2845,
+      "minecraft:total_world_time": 7030,
+      "minecraft:fly_one_cm": 7488,
+      "minecraft:crouch_one_cm": 486,
+      "minecraft:sneak_time": 170,
+      "minecraft:deaths": 1
+    },
+    "minecraft:mined": {
+      "minecraft:oak_leaves": 5,
+      "minecraft:oak_log": 7
+    },
+    "minecraft:killed": {
+      "minecraft:spider": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:string": 1,
+      "minecraft:oak_log": 7
+    },
+    "minecraft:killed_by": {
+      "minecraft:zombie": 1
+    }
+  },
+  "DataVersion": 4671
+}

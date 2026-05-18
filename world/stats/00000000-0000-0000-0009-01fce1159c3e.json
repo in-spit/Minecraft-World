@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 25263,
+      "minecraft:walk_one_cm": 15002,
+      "minecraft:leave_game": 6,
+      "minecraft:walk_under_water_one_cm": 2998,
+      "minecraft:play_time": 25263,
+      "minecraft:jump": 113,
+      "minecraft:time_since_death": 25263,
+      "minecraft:drop": 4,
+      "minecraft:sprint_one_cm": 26139,
+      "minecraft:fall_one_cm": 450,
+      "minecraft:total_world_time": 25263,
+      "minecraft:fly_one_cm": 186143,
+      "minecraft:crouch_one_cm": 782,
+      "minecraft:walk_on_water_one_cm": 351,
+      "minecraft:sneak_time": 1092
+    },
+    "minecraft:used": {
+      "minecraft:flint_and_steel": 1,
+      "minecraft:chest_minecart": 1,
+      "minecraft:debug_stick": 1,
+      "minecraft:obsidian": 12
+    },
+    "minecraft:dropped": {
+      "minecraft:obsidian": 1,
+      "minecraft:flint_and_steel": 1,
+      "minecraft:chest_minecart": 1,
+      "minecraft:debug_stick": 1
+    }
+  },
+  "DataVersion": 4671
+}

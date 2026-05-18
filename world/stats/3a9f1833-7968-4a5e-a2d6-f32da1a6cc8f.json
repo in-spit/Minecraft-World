@@ -1,0 +1,55 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 2,
+      "minecraft:time_since_rest": 13234,
+      "minecraft:walk_one_cm": 37491,
+      "minecraft:leave_game": 3,
+      "minecraft:walk_under_water_one_cm": 657,
+      "minecraft:damage_taken": 105,
+      "minecraft:damage_dealt": 10,
+      "minecraft:play_time": 13234,
+      "minecraft:jump": 364,
+      "minecraft:time_since_death": 13234,
+      "minecraft:open_barrel": 3,
+      "minecraft:sprint_one_cm": 27217,
+      "minecraft:fall_one_cm": 11626,
+      "minecraft:total_world_time": 13234,
+      "minecraft:fly_one_cm": 67915,
+      "minecraft:walk_on_water_one_cm": 1182,
+      "minecraft:crouch_one_cm": 1301,
+      "minecraft:sneak_time": 565,
+      "minecraft:climb_one_cm": 2387
+    },
+    "minecraft:picked_up": {
+      "minecraft:oak_log": 5,
+      "minecraft:stick": 2,
+      "minecraft:rail": 1,
+      "minecraft:oak_planks": 1,
+      "minecraft:torch": 5,
+      "minecraft:oak_sapling": 1,
+      "minecraft:bread": 32
+    },
+    "minecraft:used": {
+      "minecraft:crafting_table": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:oak_sapling": 1,
+      "minecraft:bread": 2,
+      "minecraft:torch": 1,
+      "minecraft:rail": 1
+    },
+    "minecraft:mined": {
+      "minecraft:wall_torch": 1,
+      "minecraft:oak_leaves": 1,
+      "minecraft:rail": 1,
+      "minecraft:oak_log": 5
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 4,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:oak_planks": 20,
+      "minecraft:crafting_table": 1
+    }
+  },
+  "DataVersion": 4671
+}
